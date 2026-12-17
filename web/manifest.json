@@ -1,6 +1,6 @@
 {
-    "name": "school_saas_transport",
-    "short_name": "school_saas_transport",
+    "name": "Vidyasetu Transport",
+    "short_name": "Vidyasetu Transport",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
